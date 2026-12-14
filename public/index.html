@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Akisora – Video editing, animation and graphic design</title>
+<meta name="description" content="Akisora Creative: video editing, animation, graphic design, photography and videography. Plan your project and chat with the team.">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css"></head><body>
+<svg hidden><symbol id="a" viewBox="0 0 236 225"><path d="M8 218 118 7l110 211M78 137h47q50 0 76 29" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></symbol></svg>
+<canvas id="fx" aria-hidden="true"></canvas>
+<header><a class="brand" href="#top"><svg class="ico"><use href="#a"/></svg><span>AKISORA</span></a>
+<nav><a href="#creative">Creative</a><a href="#fashion">Fashion</a><a href="#founders">Founders</a><a href="#contact">Contact</a></nav>
+<button class="pill" id="loginBtn" type="button">Client login</button></header>
+
+<main id="site"><section class="hero" id="top"><svg class="logo"><use href="#a"/></svg><h1>AKISORA</h1><p class="tag">Create. Inspire. Elevate.</p>
+<p class="lead">Two studios under one name: creative production and custom fashion.</p><a class="pill big" href="#creative">Explore the studios</a></section>
+<section id="creative"><h2>Creative</h2><p class="sub">Video, animation and design for brands that want to look sharp.</p><div class="grid">
+<div class="card"><h3>Video editing</h3><p>Reels, ads, YouTube and event films.</p></div><div class="card"><h3>Animation</h3><p>Motion graphics, logo animation and explainers.</p></div>
+<div class="card"><h3>Graphic design</h3><p>Posters, social creatives, logos and brand kits.</p></div><div class="card"><h3>Photo editing</h3><p>Colour correction and retouching.</p></div>
+<div class="card"><h3>Videography</h3><p>On-location shoots for brands and events.</p></div><div class="card"><h3>Photography</h3><p>Product, portrait and event photography.</p></div></div></section>
+<section id="fashion"><h2>Fashion</h2><p class="sub">Dresses made to your measurements and style.</p><div class="grid"><div class="card"><h3>Customised dresses</h3><p>Tell us the occasion and we make it fit.</p></div><div class="card"><h3>Ready-made dresses</h3><p>Pieces you can buy and wear now.</p></div></div></section>
+<section id="founders"><h2>Founders</h2><div class="grid"><div class="card"><h3>Anandhakrishnan H</h3><p>Founder and CEO</p></div><div class="card"><h3>Adam Eehan</h3><p>Co-founder, Creative</p></div><div class="card"><h3>Adish Prakash</h3><p>Co-founder, Fashion</p></div></div></section>
+<section id="contact"><h2>Start a project</h2><p class="sub">Create a client account to send a brief, track progress and chat with the team.</p>
+<button class="pill big" id="startBtn" type="button">Create your account</button>
+<p class="sub" style="margin-top:28px">WhatsApp +91 85902 94115 · akisoratechnologies@gmail.com</p></section></main>
+
+<section id="auth" hidden><div class="panel"><h2 id="ah">Client login</h2><form id="af">
+<label id="nl" hidden>Your name<input id="an" autocomplete="name"></label><label>Email<input id="ae" type="email" autocomplete="email" required></label>
+<label>Password<input id="ap" type="password" autocomplete="current-password" minlength="8" required></label>
+<p class="err" id="aerr" role="alert"></p><button class="pill big" type="submit">Log in</button></form>
+<p class="sub"><a href="#" id="sw">New here? Create an account</a></p></div></section>
+
+<section id="dash" hidden><div class="dtop"><h2>Hello, <span id="who"></span></h2><div class="tabs">
+<button data-tab="brief" class="tb">New brief</button><button data-tab="orders" class="tb">Orders</button><button data-tab="chat" class="tb" id="chatTab">Chat</button><button id="out" class="tb">Log out</button></div></div>
+<div class="tab" id="t-brief" hidden><form class="panel wide" id="bf"><label>What do you need?<select id="bk"><option value="video">Video editing</option><option value="animation">Animation</option><option value="design">Graphic design</option></select></label>
+<label>Describe your project<textarea id="bd" rows="4" required></textarea></label><label>Format or platform (for example: Instagram reel, 1080x1920)<input id="bfm"></label>
+<label>Link to your files (Google Drive, Dropbox or Frame.io, shared with view access)<input id="bl" placeholder="https://" inputmode="url"></label>
+<label class="chk"><input type="checkbox" id="br"> Rush delivery</label><p class="err" id="berr" role="alert"></p><button class="pill big" type="submit">Send brief</button></form></div>
+<div class="tab" id="t-orders" hidden><div id="ol"></div></div>
+<div class="tab" id="t-chat" hidden><div class="chat"><div id="threads"></div><div class="cbox"><div class="cw" id="cw"></div><div id="msgs" class="msgs"></div>
+<form id="cf"><input id="cm" placeholder="Type a message" autocomplete="off" maxlength="2000"><button class="pill" type="submit">Send</button></form></div></div></div></section>
+
+<a class="wa" href="https://wa.me/918590294115" aria-label="Chat on WhatsApp">WhatsApp</a>
+<script src="/socket.io/socket.io.js"></script><script src="/fx.js"></script><script src="/app.js"></script></body></html>
